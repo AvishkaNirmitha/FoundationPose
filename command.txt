@@ -1,0 +1,6 @@
+asus@asus-ASUS-TUF-Gaming-A15-FA507NVR-FA507NVR:~/Desktop/works/46_foundation_pose/FoundationPose$ source .venv/bin/activate
+(FoundationPose) asus@asus-ASUS-TUF-Gaming-A15-FA507NVR-FA507NVR:~/Desktop/works/46_foundation_pose/FoundationPose$ 
+this is how i activate venv
+
+
+source .venv/bin/activate
